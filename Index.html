@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV Minimalista Profesional</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+    <!-- FORMULARIO -->
+    <div class="form">
+        <h2>Currículum</h2>
+
+        <label>Color corporativo</label>
+        <input type="color" id="colorPicker" value="#111111">
+
+        <input type="file" id="foto" accept="image/*">
+
+        <input type="text" id="nombre" placeholder="Nombre completo">
+        <input type="text" id="profesion" placeholder="Profesión">
+        <input type="email" id="correo" placeholder="Correo">
+        <input type="text" id="telefono" placeholder="Teléfono">
+
+        <textarea id="perfil" placeholder="Perfil profesional"></textarea>
+        <textarea id="educacion" placeholder="Educación"></textarea>
+        <textarea id="experiencia" placeholder="Experiencia"></textarea>
+        <textarea id="habilidades" placeholder="Habilidades (separadas por coma)"></textarea>
+        <textarea id="refPersonal" placeholder="Referencias personales"></textarea>
+        <textarea id="refLaboral" placeholder="Referencias laborales"></textarea>
+
+        <button onclick="generarPDF()">Descargar PDF</button>
+    </div>
+
+    <!-- PREVIEW -->
+    <div class="preview" id="cvPreview">
+
+        <div class="header">
+
+            <!-- CUADRO FOTO -->
+            <div class="photo-box" id="photoBox">
+                <img id="previewFoto">
+            </div>
+
+            <div>
+                <h1 id="prevNombre">Tu Nombre</h1>
+                <h3 id="prevProfesion"></h3>
+            </div>
+        </div>
+
+        <div class="contact">
+            <span id="prevCorreo"></span>
+            <span id="prevTelefono"></span>
+        </div>
+
+        <div class="section">
+            <h2>Perfil</h2>
+            <p id="prevPerfil"></p>
+        </div>
+
+        <div class="section">
+            <h2>Educación</h2>
+            <p id="prevEducacion"></p>
+        </div>
+
+        <div class="section">
+            <h2>Experiencia</h2>
+            <p id="prevExperiencia"></p>
+        </div>
+
+        <div class="section">
+            <h2>Habilidades</h2>
+            <ul id="prevHabilidades"></ul>
+        </div>
+
+        <div class="section">
+            <h2>Referencias Personales</h2>
+            <p id="prevRefPersonal"></p>
+        </div>
+
+        <div class="section">
+            <h2>Referencias Laborales</h2>
+            <p id="prevRefLaboral"></p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="function.js"></script>
+</body>
+</html>
